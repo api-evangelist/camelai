@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-camelAI is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://camelai.com/
+camelAI provides an open-source platform for hosting durable AI agents via its MIT‑licensed runtime camelRun. Users can run agents in the cloud or self‑host on their own infrastructure, with support for custom Discord bots, AI coding assistance (camelCode), and seamless integration with popular LLMs. Backed by Y‑Combinator and founded in 2022, camelAI aims to democratize AI agent deployment for developers and enterprises alike.
+
+**Areas:** AI · Open-source · Agent Hosting · Cloud · Developer Tools
+
+## camelAI on APIs.io
+
+Everything profiled for camelAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/camelai/](https://apis.io/providers/camelai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [camelAI API](https://apis.io/apis/camelai/camelai-api/) — camelAI API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-13); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Camelai Webhooks](https://apis.io/asyncapis/camelai/camelai-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV2AgentsIdorkeyHistoryResponse](https://apis.io/schemas/camelai/camelai-get-v2-agents-idorkey-history-response/)
+- [PatchV2ChannelsIdRequest](https://apis.io/schemas/camelai/camelai-patch-v2-channels-id-request/)
+- [PostV2AgentsIdorkeyRunsRequest](https://apis.io/schemas/camelai/camelai-post-v2-agents-idorkey-runs-request/)
+- [PostV2ReposRepoidWriteRequest](https://apis.io/schemas/camelai/camelai-post-v2-repos-repoid-write-request/)
+- [PostV2VoiceSessionsRequest](https://apis.io/schemas/camelai/camelai-post-v2-voice-sessions-request/)
+- [PutV2AgentsKeyRequest](https://apis.io/schemas/camelai/camelai-put-v2-agents-key-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Camelai Context](https://apis.io/jsonld/camelai/camelai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [camelAI API Rules](https://apis.io/rules/camelai/camelai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [camelAI Authentication](https://apis.io/security/camelai/camelai-authentication/)
+- [camelAI Domain Security](https://apis.io/security/camelai/camelai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [camelAI Plans Pricing](https://apis.io/plans/camelai/camelai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://camelai.com/)
+- [Documentation](https://camelai.com/docs/camelrun/overview)
+- [Getting started](https://camelai.com/docs/getting-started/overview)
+- [Pricing](https://camelai.com/pricing)
+- [Support](https://camelai.com/support)
+- [Blog](https://camelai.com/blog)
+- [Terms of service](https://camelai.com/terms)
+- [Privacy policy](https://camelai.com/privacy-policy)
+- [GitHub](https://github.com/qaml-ai)
+
+## API Evangelist rating
+
+**Kin Score 54.2** — developing · rubric 0.35.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 57.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 46.5 |
+| Access clarity | 59.1 |
+
+**Agent readiness 41.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/camelai/](https://apis.io/providers/camelai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for camelAI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/camelai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
